@@ -2,7 +2,7 @@
 
 **Kenya · GIS and remote sensing · Natural resources**
 
-I’m a Natural Resources student in Kenya. I use QGIS to study how people access places and how landscapes change. My current research focuses on a question for forest restoration teams on the eastern slopes of Mount Kenya.
+I’m a  student in Kenya. I use QGIS to study how people access places and how landscapes change. My current research focuses on a question for forest restoration teams on the eastern slopes of Mount Kenya.
 
 > How reliably can satellite data estimate forest carbon stocks and track recovery across different parts of the mountain?
 
