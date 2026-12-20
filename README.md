@@ -18,9 +18,9 @@ I’m mapping the study area for a comparison of Google AlphaEarth Foundations a
 
 Which roads pass within 2 km of a study point in Chuka? I mapped the roads inside a circular buffer using OpenStreetMap data. The green boundary shows straight-line distance from the red point. Following the roads can take you farther.
 
-[![Chuka road map with a red study point and a green 2 km buffer](projects/chuka/preview.jpg)](projects/chuka/Chuka_2km_Route_Analysis_Map_Final.pdf)
+[![Chuka road map with a red study point and a green 2 km buffer](projects/chuka/preview.jpg)](projects/chuka/)
 
-[View the full PDF](projects/chuka/Chuka_2km_Route_Analysis_Map_Final.pdf) · [Read the method and limitations](projects/chuka/)
+[Read the method and limitations](projects/chuka/)
 
 ### Tunstead Quarry · Landscape mapping
 **Exploratory work** · Derbyshire, United Kingdom
@@ -31,4 +31,4 @@ I’m working on a site map of the quarry and its surroundings. My next step is 
 
 I welcome research collaborations, volunteer opportunities and freelance mapping projects, especially in forest restoration, watershed management and land-use change.
 
-[Start a conversation about a project](https://github.com/RalphGiddy/RalphGiddy/issues/new) · GitHub issues are public, so please leave out confidential details.
+This portfolio shares watermarked previews and project notes. I keep working datasets and QGIS files private.

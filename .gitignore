@@ -1,0 +1,14 @@
+# Only publish reviewed portfolio notes and watermarked previews.
+*
+!*/
+!.gitignore
+!README.md
+!/projects/**/preview.jpg
+# Keep local working folders excluded even when they contain preview files.
+private/
+data/
+datasets/
+raw/
+exports/
+.qgis/
+.git/
