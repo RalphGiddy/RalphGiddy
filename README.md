@@ -13,10 +13,14 @@ I’m a  student in Kenya. I use QGIS to study how people access places and how 
 
 I’m mapping the study area for a comparison of Google AlphaEarth Foundations and Sentinel-2. I plan to test carbon estimates from both approaches against independent biomass reference data and examine where the estimates disagree. A later phase will use elevation data to map watersheds and explore forest change by catchment.
 
-### Chuka · Route and proximity mapping
-**Map completed** · Kenya
+### Chuka · 2 km route proximity analysis
+**Completed map** · Chuka, Kenya · QGIS
 
-I created a QGIS map showing local routes around a reference point in Chuka. I used a 2 km buffer and OpenStreetMap roads to distinguish straight-line proximity from distance travelled along a road.
+Which roads pass within 2 km of a study point in Chuka? I mapped the roads inside a circular buffer using OpenStreetMap data. The green boundary shows straight-line distance from the red point. Following the roads can take you farther.
+
+[![Chuka road map with a red study point and a green 2 km buffer](projects/chuka/preview.jpg)](projects/chuka/Chuka_2km_Route_Analysis_Map_Final.pdf)
+
+[View the full PDF](projects/chuka/Chuka_2km_Route_Analysis_Map_Final.pdf) · [Read the method and limitations](projects/chuka/)
 
 ### Tunstead Quarry · Landscape mapping
 **Exploratory work** · Derbyshire, United Kingdom
